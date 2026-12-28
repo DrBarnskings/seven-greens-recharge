@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:#F7F1E8;color:#141110;font-family:'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#F7F1E8;z-index:50}
+h1,h2{font-weight:800;line-height:1.02;letter-spacing:-.03em}
+h2{font-size:clamp(2rem,5vw,3.6rem)}
+.btn{display:inline-block;background:#1F5E34;color:#fff;font-weight:700;border-radius:99px;padding:.8rem 1.5rem}
+button:focus-visible,a:focus-visible{outline:3px solid #C99A45;outline-offset:3px}
+.dot{position:absolute;width:6px;height:6px;border-radius:9px;background:#C99A45;animation:f 6s ease-in-out infinite alternate}
+@keyframes f{to{transform:translate(14px,-40px);opacity:.2}}
+.drift{animation:d 5s ease-in-out infinite alternate}@keyframes d{to{translate:0 -14px}}
+.b svg{width:56px;height:24px;flex:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
