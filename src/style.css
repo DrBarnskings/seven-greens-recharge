@@ -14,3 +14,4 @@ button:focus-visible,a:focus-visible{outline:3px solid #C99A45;outline-offset:3p
 .drift{animation:d 5s ease-in-out infinite alternate}@keyframes d{to{translate:0 -14px}}
 .b svg{width:56px;height:24px;flex:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+#ben{overflow:hidden}
