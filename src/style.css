@@ -13,5 +13,13 @@ button:focus-visible,a:focus-visible{outline:3px solid #C99A45;outline-offset:3p
 @keyframes f{to{transform:translate(14px,-40px);opacity:.2}}
 .drift{animation:d 5s ease-in-out infinite alternate}@keyframes d{to{translate:0 -14px}}
 .b svg{width:56px;height:24px;flex:none}
+@keyframes blink{0%,45%{opacity:1}50%,95%{opacity:0}100%{opacity:1}}
+.caret-blink{animation:blink .9s step-end infinite}
+@keyframes cta-yg-blink{
+ 0%,100%{background-color:#1F5E34;color:#fff;box-shadow:0 0 0 0 rgba(154,205,50,0)}
+ 20%,60%{background-color:#9ACD32;color:#141110;box-shadow:0 0 0 6px rgba(154,205,50,.4),0 0 22px rgba(154,205,50,.55)}
+ 40%,80%{background-color:#1F5E34;color:#fff;box-shadow:0 0 0 0 rgba(154,205,50,0)}
+}
+.cta-blink{animation:cta-yg-blink 1.4s ease-in-out}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
 #ben{overflow:hidden}
